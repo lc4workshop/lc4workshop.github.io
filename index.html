@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LC4 2027 – Sixth Workshop on Low Resource Cross‑Domain, Cross‑Lingual, and Cross‑Modal Content Analysis (LC4) @ SPELLL 2027</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <meta name="description" content="LC4 2027 at SPELLL 2027: Knowledge-Grounded Content Analysis for Low-Resource Languages. Call for papers, research topics, important dates and organizing committee.">
+    <title>LC4 2027 – Sixth Workshop on Low Resource Cross-Domain, Cross-Lingual, and Cross-Modal Content Analysis @ SPELLL 2027</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
@@ -89,265 +90,279 @@
         html { scroll-behavior: smooth; }
         ::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-track { background: var(--bg-light); }
         ::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 4px; } ::-webkit-scrollbar-thumb:hover { background: var(--primary-dark); }
+    
+        .nav ul { gap: .65rem; }
+        .nav a { display: block; padding: .6rem .9rem; }
+        .section, [id] { scroll-margin-top: 115px; }
+        .hero .theme { display: block; font-weight: 700; margin-top: .8rem; }
+        .topic-group { margin-top: 1.8rem; }
+        .topic-group h3 { color: #1e3a8a; margin-bottom: .55rem; font-size: 1.15rem; }
+        .topic-group li, .references li { margin-bottom: .45rem; }
+        .references { overflow-wrap: anywhere; }
+        .references a, .main-column a { color: #4338ca; text-underline-offset: 3px; }
+        .question-card { display: flex; gap: .75rem; align-items: flex-start; }
+        .question-number { color: #3730a3; font-weight: 700; flex: 0 0 auto; }
+        .date-value { text-align: right; margin-left: .65rem; }
+        .sidebar-card { min-width: 0; }
+        .contact-item { overflow-wrap: anywhere; }
+        .footer { text-align: center; color: var(--text-secondary); background: var(--bg-light); border-top: 1px solid var(--border); padding: 1.5rem 1rem; font-size: .9rem; }
+        .nav a:focus-visible, a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
+        @media (max-width: 1000px) { .content-grid { grid-template-columns: minmax(0, 1fr) 300px; gap: 1.5rem; } .main-column { padding: 2rem; } .research-questions { grid-template-columns: 1fr; } }
+        @media (max-width: 768px) { .content-grid { grid-template-columns: minmax(0, 1fr); } .sidebar { order: 0; } .nav-container { justify-content: flex-start; overflow-x: auto; } .nav ul { flex-wrap: nowrap; gap: .5rem; } .nav a { white-space: nowrap; } .main-column { padding: 1.25rem; } .sidebar-card { padding: 1.25rem; } .section-title { font-size: 1.7rem; } .date-item { align-items: flex-start; } .section, [id] { scroll-margin-top: 85px; } .hero .date-location { border-radius: 20px; } }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
     </style>
 </head>
 <body>
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>LC4 2026</h1>
-                <p class="subtitle">
-                    Fifth workshop on Low Resource Cross Domain, Cross Lingual, Cross Modal Content Analysis (LC4) @ SPELLL 2026<br>
-                    <span style="opacity:0.95;">Theme: <strong>Agentic Applications</strong></span>
-                </p>
-                <div class="date-location">
-                    📅 2026 (Dec 17-19) • 🏛️ Venue : Amrita Vishwa Vidyapeetham, Coimbatore, India • 🌐 In‑person (remote presentations allowed)
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Navigation -->
-    <nav class="nav">
-        <div class="container">
-            <div class="nav-container">
-                <ul>
-                    <li><a href="#home" class="active">🏠 Home</a></li>
+    <header class="hero">
+        <div class="container"><div class="hero-content">
+            <h1>LC4 2027</h1>
+            <p class="subtitle">Sixth Workshop on Low Resource Cross-Domain, Cross-Lingual, and Cross-Modal Content Analysis (LC4) @ SPELLL 2027
+                <span class="theme">Knowledge-Grounded Content Analysis for Low-Resource Languages</span>
+            </p>
+            <div class="date-location">📅 May 31 – June 2, 2027 • SPELLL 2027</div>
+        </div></div>
+    </header>
+    <nav class="nav" aria-label="Workshop navigation"><div class="container"><div class="nav-container"><ul>
+                    <li><a href="#home" class="active" aria-current="location">🏠 Home</a></li>
                     <li><a href="#overview">📄 Overview</a></li>
-                    <li><a href="#topics">🧩 Topics of Interest</a></li>
+                    <li><a href="#questions">❓ Research Questions</a></li>
+                    <li><a href="#topics">🧩 Topics</a></li>
+                    <li><a href="#speaker">🎤 Speaker</a></li>
                     <li><a href="#dates">📅 Key Dates</a></li>
                     <li><a href="#organizers">👥 Organizers</a></li>
                     <li><a href="#pc">🧑‍⚖️ Program Committee</a></li>
+                    <li><a href="#refs">📚 References</a></li>
                     <li><a href="#contact">📧 Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="main-content">
-        <div class="container">
-            <div class="content-grid">
-                <!-- Main Column -->
-                <div class="main-column">
-                    <!-- News Section -->
-                    <section class="section" id="home">
-                        <div class="news-section">
-                            <h2 style="color:#0f172a; margin-bottom:0.5rem; font-size:1.4rem;">📢 Announcement</h2>
-                            <p style="font-size:1.05rem;">
-                                The <strong>Fifth</strong> Workshop on Low Resource Cross-Domain, Cross-Lingual, and Cross-Modal Content Analysis (LC4) invites submissions addressing novel  techniques for detecting, classifying, and modeling multimedia content under cross-domain, cross-lingual, and cross-modal settings. With the proliferation of the internet and the advent of generative AI and Large Language Models (LLMs), the creation and spread of multimedia content across diverse platforms have intensified. This raises new challenges in agentic content monitoring, adaptive reasoning, and trust-aware decision-making, particularly in low-resource settings.
-                                Invited speakers and final dates will be announced soon. Official site: <a href="https://lc4workshop.github.io/" target="_blank">lc4workshop.github.io</a>.
-                            </p>
-                            <p style="font-size:1.05rem;">
-                               Submission now open via <a href=" https://openreview.net/" target="_blank">OpenReview</a>.
-                            </p>
-                            <p style="margin-top:0.5rem; font-size:0.95rem; color:#334155;">Mode: In‑person workshop with remote presentation option for participants who cannot travel.</p>
+    </ul></div></div></nav>
+    <main class="main-content"><div class="container"><div class="content-grid">
+        <div class="main-column">
+            <section class="section" id="home">
+                <div class="news-section">
+                    <h2 style="color:#0f172a; margin-bottom:0.5rem; font-size:1.4rem;">📢 Call for Papers — LC4 2027</h2>
+                    <p style="font-size:1.05rem;">The sixth edition of LC4 invites original contributions on <strong>knowledge-grounded content analysis for low-resource languages</strong>.</p>
+                    <p style="margin-top:.75rem;"><strong>Paper submission deadline: January 25, 2027.</strong></p>
+                    <p style="margin-top:.5rem;">Submission link, venue and presentation format: to be announced.</p>
+                    <p style="margin-top:.5rem;">Official workshop website: <a href="https://lc4workshop.github.io/" target="_blank" rel="noopener noreferrer">lc4workshop.github.io</a>.</p>
+                </div>
+            </section>
+            <section id="overview" class="section">
+                <h2 class="section-title">🎯 Overview</h2>
+                        <p style="font-size:1.05rem; line-height:1.8; margin-bottom:1rem;">The Sixth Workshop on Low Resource Cross-Domain, Cross-Lingual, and Cross-Modal Content Analysis (LC4) invites submissions on novel techniques for detecting, classifying and modeling content across domains, languages and modalities. In line with the SPELLL 2027 theme, this sixth edition focuses on knowledge-grounded content analysis.</p>
+                        <p style="font-size:1.05rem; line-height:1.8; margin-bottom:1rem;">Generative AI and Large Language Models (LLMs) have greatly increased the amount of text, memes, speech and video shared across platforms, and much of it is code-mixed or written in low-resource languages. LLMs and vision-language models can process such content, but they often miss local entities, cultural references and code-mixed meaning, and they rarely explain their decisions.</p>
+                        <p style="font-size:1.05rem; line-height:1.8; margin-bottom:1rem;">Knowledge graphs built from text and enriched with other modalities can close these gaps. They supply culturally specific facts, serve as memory for agents, provide evidence for each prediction, and let small models inherit knowledge from large ones.</p>
+                        <p style="font-size:1.05rem; line-height:1.8; margin-bottom:1rem;">LC4 2027 welcomes work that builds such knowledge graphs for low-resource languages and uses them to analyse real content. This includes code-mixed social media posts, hate speech, misinformation and opinion, as well as memes, speech and video. Of particular interest are cross-lingual knowledge transfer, multimodal reasoning and trustworthy content analysis.</p>
+            </section>
+            <section id="questions" class="section">
+                <h2 class="section-title">❓ Research Questions</h2>
+                <p>We aim to address questions such as:</p>
+                <div class="research-questions">
+                            <div class="question-card"><span class="question-number">1.</span><span>How can autonomous AI agents reliably perform multimedia reasoning across languages, modalities, and domains with minimal supervision?</span></div>
+                            <div class="question-card"><span class="question-number">2.</span><span>How can Agentic systems effectively reason over long multimodal contexts involving text, images, audio, and video?</span></div>
+                            <div class="question-card"><span class="question-number">3.</span><span>How can cross-lingual approaches effectively bridge the resource gap between high-resource and low-resource languages to enable inclusive multilingual understanding and knowledge transfer?</span></div>
+                            <div class="question-card"><span class="question-number">4.</span><span>How can we quantify, calibrate, and improve the trustworthiness of multimodal foundation models in real-world low-resource settings?</span></div>
+                            <div class="question-card"><span class="question-number">5.</span><span>How can LLM-integrated knowledge graphs enable reliable knowledge extraction, representation, and reasoning across low-resource languages, domains, and modalities with limited annotated data?</span></div>
+                            <div class="question-card"><span class="question-number">6.</span><span>How can culturally grounded knowledge graphs help models understand code-mixed and transliterated text, sarcasm and memes that refer to local people, events and idioms?</span></div>
+                            <div class="question-card"><span class="question-number">7.</span><span>How can a knowledge graph serve as verifiable evidence for a content decision, so that flagging a post or a meme as hateful or false can be traced to explicit facts?</span></div>
+                            <div class="question-card"><span class="question-number">8.</span><span>How can the knowledge in large KG-augmented LLMs be distilled into small models that run on low-cost devices common in low-resource regions?</span></div>
+                            <div class="question-card"><span class="question-number">9.</span><span>How can content policies written in a low-resource language be encoded as knowledge (ontologies or graphs) and applied to new content without retraining the model for each rule?</span></div>
+                </div>
+            </section>
+            <section id="topics" class="section">
+                <h2 class="section-title">🧩 Topics of Interest</h2>
+                <p>We invite original contributions on, but not limited to, the following themes:</p>
+                        <div class="topic-group">
+                            <h3>Knowledge Graphs and Multimodal Knowledge Representation</h3>
+                            <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
+                            <li>LLM-assisted knowledge graph construction and enrichment</li>
+                            <li>Knowledge graph-enhanced LLMs and GraphRAG</li>
+                            <li>Cross-lingual knowledge graph alignment and reasoning</li>
+                            <li>Multimodal knowledge graphs from text, speech, images, and video</li>
+                            <li>Neuro-symbolic AI for multilingual knowledge representation</li>
+                            <li>Knowledge representation for indigenous knowledge and cultural heritage</li>
+                            <li>Culturally grounded commonsense KGs (local entities, festivals, idioms, slang) for low-resource languages</li>
+                            <li>Code-mixed and transliterated knowledge graphs</li>
+                            <li>KG construction from regional-language news, social media and government documents</li>
+                            <li>Entity linking and relation extraction for code-mixed and low-resource text</li>
+                            <li>Hallucination detection and fact-grounding of LLM outputs using knowledge graphs</li>
+                            <li>Multimodal entity linking for memes (connecting images and embedded text to KG entities)</li>
+                            </ul>
                         </div>
-                    </section>
-
-                    <!-- Overview -->
-                    <section id="overview" class="section">
-                        <h2 class="section-title">🎯 Overview</h2>
-                        <p style="font-size:1.05rem; line-height:1.8; margin-bottom:1rem;">
-                            LC4 invites work on novel computational methods to detect, classify, and model multimedia content across domains, languages, and modalities—
-                            with a special focus on <strong>Agentic AI & Autonomous Multimodal Intelligence
-</strong>, <strong>Low-Resource and Cross-Lingual Learning</strong>, and <strong>Human-Centered and Responsible AI</strong> in supervision‑sparse settings.
-                            We especially welcome contributions that leverage <strong>foundational models</strong> (LLMs and multimodal agents) for robust, interpretable, and socially impactful analysis in low‑resource contexts.
-                        </p>
-                    </section>
-
-                    <!-- Topics -->
-                    <section id="topics" class="section">
-
-    <h2 class="section-title">🧩 Topics of Interest</h2>
-
-    <h3 style="margin-top:1.5rem; color:#1e3a8a;">Agentic AI &amp; Autonomous Multimodal Intelligence</h3>
-    <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
-        <li>Agentic workflows for multilingual analysis</li>
-        <li>Large Language Models (LLMs)</li>
-        <li>Vision-Language Foundation Models (VLMs)</li>
-        <li>Speech Foundation Models</li>
-        <li>Retrieval-Augmented Generation (RAG)</li>
-        <li>Agentic AI for multimedia analysis</li>
-        <li>Multi-agent collaboration for content understanding</li>
-        <li>Parameter-efficient fine-tuning and prompting strategies</li>
-        <li>Multimodal document intelligence</li>
-        <li>OCR and document understanding for low-resource scripts</li>
-    </ul>
-
-    <h3 style="margin-top:1.8rem; color:#1e3a8a;">Low-Resource and Cross-Lingual Learning</h3>
-    <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
-        <li>Multilingual and low-resource language models</li>
-        <li>Transfer learning for underrepresented languages</li>
-        <li>Cross-lingual retrieval and semantic alignment</li>
-        <li>Multilingual summarization, question answering, and information extraction</li>
-        <li>Code-mixed misinformation detection</li>
-        <li>Cross-lingual knowledge transfer</li>
-        <li>Synthetic data generation</li>
-        <li>Indigenous and endangered language resources</li>
-    </ul>
-
-    <h3 style="margin-top:1.8rem; color:#1e3a8a;">Human-Centered and Responsible AI</h3>
-    <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
-        <li>Human–AI collaborative fact-checking</li>
-        <li>Annotation quality and consensus modeling</li>
-        <li>Bias and fairness in moderation systems</li>
-        <li>Privacy-preserving misinformation analysis</li>
-        <li>Transparent and interpretable AI systems</li>
-        <li>Ethical deployment in sensitive contexts</li>
-    </ul>
-
-    <p style="margin-top:1rem; font-size:0.95rem; color:#334155;">
-        Invited Speakers: <strong>TBA</strong>
-    </p>
-
-</section>
-
-
-                    <!-- Key Dates -->
-                    <section id="dates" class="section">
-                        <h2 class="section-title">📅 Key Dates <span class="badge">TBA</span></h2>
-                        <div class="dates-grid">
-                        
-                            <div class="date-item"><span class="date-text">Paper Submission Deadline</span><span class="date-value">Aug 17, 2026</span></div>
-                            <div class="date-item"><span class="date-text">Review Period</span><span class="date-value">Aug 18,2026 - Sep 14,2026</span></div>
-                            <div class="date-item"><span class="date-text">Decision Period</span><span class="date-value">Sep 15,2026 - Sep 18,2026</span></div>
-                            <div class="date-item"><span class="date-text">Acceptance Notification</span><span class="date-value">Sep 20, 2026</span></div>                           
-                            <div class="date-item"><span class="date-text">Camera-Ready Submission</span><span class="date-value">Oct 03, 2026</span></div>                            
-                            <div class="date-item"><span class="date-text">Workshop Date</span><span class="date-value">Dec 17-19, 2026</span></div>
+                        <div class="topic-group">
+                            <h3>Cross-Domain and Cross-Modal Content Analysis</h3>
+                            <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
+                            <li>Domain adaptation for multilingual content analysis</li>
+                            <li>Cross-modal representation learning and semantic alignment</li>
+                            <li>Multilingual sentiment, emotion, and opinion mining</li>
+                            <li>Social media content analysis across languages</li>
+                            <li>Cross-domain information extraction and knowledge discovery</li>
+                            <li>Knowledge-enhanced sentiment, emotion and sarcasm analysis of code-mixed text (e.g., Tamil–English, Kannada–English, Irish–English)</li>
+                            <li>KG-grounded hate speech and offensive language detection, including span-level explanation</li>
+                            <li>Meme and image–text analysis using knowledge graphs</li>
+                            <li>Feature-level and decision-level fusion of text, image, audio and KG features</li>
+                            <li>Speech and short video as additional evidence for content analysis (e.g., event or scene graphs linked to text)</li>
+                            </ul>
                         </div>
-
-                    </section>
-
-                    <!-- Program Committee -->
-                    <section id="pc" class="section">
-                        <h2 class="section-title">🧑‍⚖️ Program Committee</h2>
-                        <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
-                            <li>Bhuvana J, Shiv Nadar University, Chennai, India</li>
+                        <div class="topic-group">
+                            <h3>Agentic AI &amp; Autonomous Multimodal Intelligence</h3>
+                            <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
+                            <li>Agentic workflows for multilingual analysis</li>
+                            <li>Large language models (LLMs)</li>
+                            <li>Vision-language foundation models (VLMs)</li>
+                            <li>Retrieval-Augmented Generation (RAG)</li>
+                            <li>Agentic AI for multimedia analysis</li>
+                            <li>Multimodal document intelligence</li>
+                            <li>Agents that build, query and update knowledge graphs from multilingual content</li>
+                            <li>Multi-agent verification: critic agents that check a decision against the KG to reduce errors</li>
+                            <li>Tool-using agents with KG memory for low-resource languages</li>
+                            </ul>
+                        </div>
+                        <div class="topic-group">
+                            <h3>Misinformation and Policy-Aware Moderation</h3>
+                            <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
+                            <li>KG-based fact-checking and claim verification in low-resource and code-mixed languages</li>
+                            <li>Multimodal (image–text) misinformation detection using knowledge graphs</li>
+                            <li>Detection of AI-generated text, images and audio in low-resource languages</li>
+                            <li>Harmful, offensive and misogynistic meme detection with KG-based explanation and counter-speech</li>
+                            <li>Policy-conditioned moderation: content policies in a regional language encoded as ontologies and applied without retraining</li>
+                            </ul>
+                        </div>
+                        <div class="topic-group">
+                            <h3>Efficient Knowledge-Grounded Models</h3>
+                            <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
+                            <li>Knowledge distillation from KG-augmented LLMs into small language and multimodal models</li>
+                            <li>Small language models and parameter-efficient fine-tuning for regional languages</li>
+                            <li>Continual learning as knowledge graphs and language data grow</li>
+                            <li>Quantum-enhanced machine learning and quantum KG embeddings for data-scarce settings</li>
+                            <li>Edge and on-device deployment of content analysis</li>
+                            </ul>
+                        </div>
+                        <div class="topic-group">
+                            <h3>Human-Centered and Responsible AI</h3>
+                            <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
+                            <li>Human–AI collaborative fact-checking</li>
+                            <li>Annotation quality and consensus modeling</li>
+                            <li>Transparent and interpretable AI systems</li>
+                            <li>Cultural sensitivity and contextual awareness in language models</li>
+                            <li>AI safety and responsible deployment of conversational systems</li>
+                            <li>Community-in-the-loop curation and validation of cultural knowledge graphs</li>
+                            <li>Bias in knowledge graphs and LLMs toward low-resource communities</li>
+                            <li>Knowledge-grounded applications for social good: healthcare, agriculture and education in local languages</li>
+                            </ul>
+                        </div>
+                        <div class="topic-group">
+                            <h3>Resources, Benchmarks and Evaluation</h3>
+                            <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
+                            <li>Knowledge graphs, lexicons and annotated corpora for Dravidian, Celtic and other low-resource languages</li>
+                            <li>Benchmarks for KG-grounded content analysis and explanation</li>
+                            <li>Metrics for explanation faithfulness and evidence quality</li>
+                            <li>Negative results and reproducibility studies</li>
+                            </ul>
+                        </div>
+            </section>
+            <section id="speaker" class="section">
+                <h2 class="section-title">🎤 Invited Speaker</h2>
+                <p><strong>To be announced (TBA).</strong></p>
+            </section>
+            <section id="dates" class="section">
+                <h2 class="section-title">📅 Important Dates</h2>
+                <div class="dates-grid">
+                            <div class="date-item"><span class="date-text">Paper Submission Deadline</span><span class="date-value">Jan 25, 2027</span></div>
+                            <div class="date-item"><span class="date-text">Review Period</span><span class="date-value">Jan 26 – Feb 12, 2027</span></div>
+                            <div class="date-item"><span class="date-text">Decision Period</span><span class="date-value">Feb 13 – 15, 2027</span></div>
+                            <div class="date-item"><span class="date-text">Acceptance Notification</span><span class="date-value">Feb 17, 2027</span></div>
+                            <div class="date-item"><span class="date-text">Camera-Ready Submission</span><span class="date-value">March 1, 2027</span></div>
+                            <div class="date-item"><span class="date-text">Conference Date</span><span class="date-value">May 31 – June 2, 2027</span></div>
+                </div>
+            </section>
+            <section id="pc" class="section">
+                <h2 class="section-title">🧑‍⚖️ Program Committee</h2>
+                <ul class="ul-clean" style="font-size:1.02rem; line-height:1.85;">
                             <li>Dhanalakshmi V, Subramania Bharathi School of Tamil Language &amp; Literature, Pondicherry University, India</li>
-                            <li>Ramesh Kannan R, Vellore Institute of Technology, Chennai, India</li>
-                            <li>Dhivya Chinnappa, JP Morgan Chase &amp; Co., Texas, USA</li>
+                            <li>Dhivya Chinnappa, Legion Intelligence, USA</li>
                             <li>Onkar Krishna, Hitachi Ltd., Japan</li>
                             <li>Sathyaraj T, Sri Krishna Adithya College of Arts and Science, Coimbatore, India</li>
                             <li>Sharath Kumar, Hitachi India R&amp;D, India</li>
                             <li>Soubraylu Sivakumar, SRM Institute of Science and Technology, Chennai, India</li>
                             <li>Vaishali Ganganwar, Army Institute of Technology, Pune, India</li>
+                            <li>Ramraj S, Vellore Institute of Technology, Vellore, India</li>
                             <li>Yuta Koreeda, Hitachi Ltd., Japan</li>
-                        </ul>
-                    </section>
-                    <!-- References (optional for CFP page) -->
-                    <section id="refs" class="section">
-                        <h2 class="section-title">📚 Selected References</h2>
-                        <ol class="ul-clean" style="font-size:1.02rem; line-height:1.7; margin-left:1.25rem;">                  
-                           <li>  Sakshi Gupta, Shunmuga Priya Muthusamy Chinnan, Saranya Rajiakodi, Ratnavel Rajalakshmi, and Bharathi Raja Chakravarthi. 2026. GYAAN-SAHIT: A Persona-Driven Multi-Agent Framework for Caste-Based Hate Speech Detection. In Proceedings of the Sixth Workshop on Language Technology for Equality, Diversity, Inclusion, pages 76–90,  Association for Computational Linguistics.</li>
-
-<li> Rajalakshmi, R., Karmarkar, O.P., Mallik, B. (2026). Multilingual Content Moderation: Advanced Hate Speech Detection with XLM-RoBERTa. In: Bhateja, V., El Barachi, M., Azar, A.T., Sharma, D.K. (eds) Information System Design: Big Data Analytics and Data Science. ISDIA 2025. Lecture Notes in Networks and Systems, vol 1539. Springer, Singapore. https://doi.org/10.1007/978-981-96-9248-4_6 </li>
-
-<li> Premjith B, Jyothish Lal G, Bharathi Raja Chakravarthi, Saranya Rajiakodi, Thenmozhi Durairaj, Ratnavel Rajalakshmi, Rahul Ponnusamy, and Chinthala Bhuvanesh. 2026. Shared Task on Prompt Style Recovery for Large Language Models in Telugu. In Proceedings of the Sixth Workshop on Speech, Vision, and Language Technologies for Dravidian Languages, pages 124–133, Underline (Virtual). Association for Computational Linguistics.</li>
-
-<li> Shibani, A., Mattins, F., Selvaraj, S., Rajalakshmi, R., & Bharathy, G. (2024). Tamil Co-Writer: Towards Inclusive Use of Generative AI for Writing Support. In LAK Workshops (pp. 240-248).</li>
-
-<li> Manikandan Ravikiran, Ratnavel Rajalakshmi, Bharathi Raja Chakravarthi, Anand Kumar Madasamy, and Sajeetha Thavareesan. 2024. Findings of the First Shared Task on Offensive Span Identification from Code-Mixed Kannada-English Comments. In Proceedings of the Fourth Workshop on Speech, Vision, and Language Technologies for Dravidian Languages, pages 43–48, St. Julian's, Malta. Association for Computational Linguistics.</li>
-
-<li> Ravikiran, M., Chakravarthi, B., Madasamy, A.B., Sivanesan, S., Rajalakshmi, R., Thavareesan, S., Ponnusamy, R., & Mahadevan., S. (2022). Findings of the Shared Task on Offensive Span Identification fromCode-Mixed Tamil-English Comments. ArXiv, abs/2205.06118.</li>
-
-                        </ol>
-                    </section>
+                </ul>
+            </section>
+            <section id="refs" class="section">
+                <h2 class="section-title">📚 References</h2>
+                <ol class="ul-clean references" style="font-size:1.02rem; line-height:1.7;">
+                            <li>Zhuang, X., Thenmozhi, D., Rajalakshmi, R. Bharathi Raja Chakravarthi, Knowledge-augmented multimodal framework for detecting and countering misogynistic memes. International Journal of Data Science and Analytics 22, 267 (2026). <a href="https://doi.org/10.1007/s41060-026-01244-0" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s41060-026-01244-0</a></li>
+                            <li>Rameshkannan.R., Rajalakshmi, R. Code-mixed offensive content categorization using multi-channel CNN with N-gram fusion and XGB. International Journal of System Assurance and Engineering Management (2026). <a href="https://doi.org/10.1007/s13198-026-03389-4" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s13198-026-03389-4</a></li>
+                            <li>Shibani, Antonette., Mattins, F., Selvaraj, S., Rajalakshmi, R., &amp; Bharathy, G. (2024). Tamil Co-Writer: Towards Inclusive Use of Generative AI for Writing Support. In LAK Workshops (pp. 240–248).</li>
+                            <li>Manikandan Ravikiran, Ratnavel Rajalakshmi, Bharathi Raja Chakravarthi, Anand Kumar Madasamy, and Sajeetha Thavareesan. 2024. Findings of the First Shared Task on Offensive Span Identification from Code-Mixed Kannada-English Comments. In Proceedings of the Fourth Workshop on Speech, Vision, and Language Technologies for Dravidian Languages, pages 43–48, St. Julian’s, Malta. Association for Computational Linguistics.</li>
+                            <li>Bhuvana, J., Mirnalinee, T.T., Seshan, D. and Koushik, A. SSNTrio@DravidianLangTech 2025: Hybrid Approach for Hate Speech Detection in Dravidian Languages with Text and Audio Modalities. In Proceedings of the Fifth Workshop on Speech, Vision, and Language Technologies for Dravidian Languages, Association for Computational Linguistics, pp. 532–536, 2025. <a href="https://doi.org/10.18653/v1/2025.dravidianlangtech-1.80" target="_blank" rel="noopener noreferrer">https://doi.org/10.18653/v1/2025.dravidianlangtech-1.80</a></li>
+                </ol>
+            </section>
+        </div>
+        <aside class="sidebar" aria-label="Workshop information">
+            <div class="sidebar-card" id="organizers">
+                <h2 style="color:var(--primary); margin-bottom:1rem; font-size:1.25rem;">👥 Organizing Committee</h2>
+                <div class="organizers-grid">
+                            <div class="organizer-card"><div class="organizer-name">Ratnavel Rajalakshmi</div><div class="organizer-affiliation">Vellore Institute of Technology, Chennai, India</div></div>
+                            <div class="organizer-card"><div class="organizer-name">Manikandan Ravikiran</div><div class="organizer-affiliation">IIT Mandi, India</div></div>
+                            <div class="organizer-card"><div class="organizer-name">Shibani Antonette</div><div class="organizer-affiliation">University of Technology Sydney (UTS), Australia</div></div>
+                            <div class="organizer-card"><div class="organizer-name">Bhuvana Jayaraman</div><div class="organizer-affiliation">Shiv Nadar University, Chennai, India</div></div>
+                            <div class="organizer-card"><div class="organizer-name">Rameshkannan R</div><div class="organizer-affiliation">Vellore Institute of Technology, Chennai, India</div></div>
                 </div>
-
-                <!-- Sidebar -->
-                <div class="sidebar">
-                    <!-- Organizers -->
-                    <div class="sidebar-card" id="organizers">
-                        <h3 style="color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center;">
-                            <span style="font-size:1.25rem; margin-right:0.5rem;">👥</span>Organizers
-                        </h3>
-                        <div class="organizers-grid">
-                            <div class="organizer-card">
-                                <div class="organizer-name">Ratnavel Rajalakshmi</div>
-                                <div class="organizer-affiliation">Vellore Institute of Technology (VIT), Chennai</div>
-                            </div>
-                            <div class="organizer-card">
-                                <div class="organizer-name">Manikandan Ravikiran</div>
-                                <div class="organizer-affiliation">ThoughtWorks (AI Research Scientist, Lead)</div>
-                            </div>
-                            <div class="organizer-card">
-                                <div class="organizer-name">Shibani Antonette</div>
-                                <div class="organizer-affiliation">University of Technology Sydney (UTS)</div>
-                            </div>
-                        </div>
-                        <div class="contact-section" id="contact">
+                <div class="contact-section" id="contact">
                             <h3>📧 Contact</h3>
                             <div class="contact-item"><strong>R. Rajalakshmi:</strong> <a href="mailto:ratnavelrajalakshmi@gmail.com">ratnavelrajalakshmi@gmail.com</a></div>
                             <div class="contact-item"><strong>M. Ravikiran:</strong> <a href="mailto:manikandan.ravikiran@gmail.com">manikandan.ravikiran@gmail.com</a></div>
                             <div class="contact-item"><strong>S. Antonette:</strong> <a href="mailto:antonette.shibani@gmail.com">antonette.shibani@gmail.com</a></div>
                         </div>
-                            <div style="margin-top:1rem; font-size:0.95rem; color:#334155;">
+                <div style="margin-top:1rem; font-size:0.95rem; color:#334155;">
                             Prior editions:
-                            <a href="https://spelll.org/SPELLL2025/index.html" target="_blank">SPELLL 2025</a>,
-                            <a href="https://spelll.org/SPELLL2024/index.html" target="_blank">SPELLL 2024</a>,
-                            <a href="https://spelll.org/SPELLL2023/index.html" target="_blank">SPELLL 2023</a>,
-                            <a href="https://spelll.org/SPELLL2023/SPELLL2022/index.html" target="_blank">SPELLL 2022</a>.
+                            <a href="https://spelll.org/SPELLL2025/index.html" target="_blank" rel="noopener noreferrer">SPELLL 2025</a>,
+                            <a href="https://spelll.org/SPELLL2024/index.html" target="_blank" rel="noopener noreferrer">SPELLL 2024</a>,
+                            <a href="https://spelll.org/SPELLL2023/index.html" target="_blank" rel="noopener noreferrer">SPELLL 2023</a>,
+                            <a href="https://spelll.org/SPELLL2023/SPELLL2022/index.html" target="_blank" rel="noopener noreferrer">SPELLL 2022</a>.
                         </div>
-                        <div class="sidebar-card" style="margin-top:1rem;">
-                            <div style="text-align:center;">
-                                <h3 style="color:#1976d2; margin-bottom:0.5rem;">Social Media</h3>
-                                <p style="margin:0;">Follow <strong>#LC42026</strong> for updates</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
             </div>
-        </div>
-    </main>
-
+            <div class="sidebar-card" style="text-align:center;">
+                <h3 style="color:#1976d2; margin-bottom:.5rem;">Social Media</h3>
+                <p>Follow <strong>#LC42027</strong> for updates.</p>
+            </div>
+        </aside>
+    </div></div></main>
+    <footer class="footer">LC4 2027 • Sixth Workshop @ SPELLL 2027</footer>
     <script>
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
+        const links = [...document.querySelectorAll('.nav a[href^="#"]')];
+        const mainLinks = links.filter(link => document.querySelector(link.getAttribute('href')).closest('.main-column'));
+        function activate(link) {
+            links.forEach(item => {
+                item.classList.toggle('active', item === link);
+                if (item === link) item.setAttribute('aria-current', 'location');
+                else item.removeAttribute('aria-current');
             });
-        });
-
-        // Active navigation highlighting
-        window.addEventListener('scroll', () => {
-            const sections = document.querySelectorAll('section[id]');
-            const navLinks = document.querySelectorAll('.nav a[href^="#"]');
-            let current = 'home';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop - 100;
-                const sectionHeight = section.clientHeight;
-                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-                    current = section.getAttribute('id');
-                }
-            });
-            navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === `#${current}`) link.classList.add('active');
-            });
-        });
-
-        // Card entrance animations
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-
-        document.querySelectorAll('.question-card, .date-item, .organizer-card').forEach(card => {
-            card.style.opacity = '0';
-            card.style.transform = 'translateY(20px)';
-            card.style.transition = 'all 0.6s ease';
-            observer.observe(card);
-        });
+        }
+        let sidebarTarget = null;
+        links.forEach(link => link.addEventListener('click', () => {
+            sidebarTarget = mainLinks.includes(link) ? null : link;
+            activate(link);
+        }));
+        function updateNavigation() {
+            const navBottom = document.querySelector('.nav').getBoundingClientRect().bottom + 30;
+            if (sidebarTarget) {
+                const target = document.querySelector(sidebarTarget.getAttribute('href'));
+                const rect = target.getBoundingClientRect();
+                if (rect.bottom > navBottom && rect.top < window.innerHeight) return;
+                sidebarTarget = null;
+            }
+            let current = mainLinks[0];
+            for (const link of mainLinks) {
+                if (document.querySelector(link.getAttribute('href')).getBoundingClientRect().top <= navBottom) current = link;
+            }
+            activate(current);
+        }
+        window.addEventListener('scroll', updateNavigation, {passive:true});
+        window.addEventListener('resize', updateNavigation);
+        if (location.hash) { const selected = links.find(link => link.getAttribute('href') === location.hash); if (selected) { if (!mainLinks.includes(selected)) sidebarTarget = selected; activate(selected); } }
+        else updateNavigation();
     </script>
 </body>
 </html>
